@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Oi, eu sou o Raul Rosa  
 
-<!--
-**raul-hrosa/raul-hrosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desenvolvedor Fullstack** com mais de 8 anos de experiência construindo **sistemas web, ERPs e plataformas de marketplace**.  
+Durante minha trajetória, já participei de todo o ciclo de desenvolvimento — da concepção da ideia até a entrega e manutenção em produção.  
+Atuei tanto no **backend** quanto no **frontend**, além de liderar times e contribuir em decisões de arquitetura e performance.  
 
-Here are some ideas to get you started:
+🚀 Tenho sólida experiência com **Node.js, Angular, PHP, MySQL e PostgreSQL**, e nos últimos anos venho explorando **C#, Spring Boot e automações com N8N** para criar soluções mais integradas e inteligentes.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Comecei minha carreira na área de **suporte técnico**, o que me ensinou a olhar sempre para o usuário final e entender a importância da **entrega com qualidade, clareza e agilidade**.  
+Gosto de resolver problemas de forma prática e de trabalhar em equipe, buscando sempre código limpo, bem estruturado e sustentável.  
+
+⚙️ **Stack & Ferramentas:**  
+🧠 Backend: Node.js, PHP, TypeScript, NestJS  
+🎨 Frontend: Angular, AngularJS  
+🗄️ Banco de Dados: MySQL, PostgreSQL  
+🔧 Outros: REST APIs, Docker, Git, Clean Code  
+
+📧 [raul.hrosa@gmail.com](mailto:raul.hrosa@gmail.com)  
+🔗 [linkedin.com/in/raulhrosa](https://linkedin.com/in/raulhrosa)  
